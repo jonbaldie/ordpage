@@ -1,0 +1,16 @@
+File: prof.test
+Type: cpu
+Time: 2026-12-03 21:14:12 GMT
+Duration: 2.50s, Total samples = 2090ms (83.61%)
+Showing nodes accounting for 1870ms, 89.47% of 2090ms total
+Dropped 33 nodes (cum <= 10.45ms)
+Showing top 8 nodes out of 52
+      flat  flat%   sum%        cum   cum%
+     750ms 35.89% 35.89%     1950ms 93.30%  github.com/google/btree.run
+     250ms 11.96% 47.85%      500ms 23.92%  github.com/google/btree.(*BTreeG[go.shape.uint64]).Has
+     250ms 11.96% 59.81%      250ms 11.96%  github.com/google/btree.(*band[go.shape.uint64]).Has
+     160ms  7.66% 67.46%      190ms  9.09%  github.com/google/btree.(*band[go.shape.uint64]).scanPages
+     130ms  6.22% 73.68%      290ms 13.88%  github.com/google/btree.(*band[go.shape.uint64]).writable
+     130ms  6.22% 79.90%      130ms  6.22%  runtime.memclrNoHeapPointers
+     100ms  4.78% 84.69%      490ms 23.44%  github.com/google/btree.(*BTreeG[go.shape.uint64]).ReplaceOrInsert
+     100ms  4.78% 89.47%      370ms 17.70%  github.com/google/btree.(*band[go.shape.uint64]).ReplaceOrInsert

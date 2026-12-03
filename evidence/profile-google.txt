@@ -1,0 +1,15 @@
+File: prof.test
+Type: cpu
+Time: 2026-12-03 21:14:09 GMT
+Duration: 2.52s, Total samples = 1990ms (78.90%)
+Showing nodes accounting for 1670ms, 83.92% of 1990ms total
+Showing top 8 nodes out of 69
+      flat  flat%   sum%        cum   cum%
+     480ms 24.12% 24.12%     1020ms 51.26%  sort.Search (inline)
+     350ms 17.59% 41.71%      350ms 17.59%  github.com/google/btree.BenchmarkCycle.func1.1.NewOrderedG[go.shape.uint64].Less[go.shape.uint64].2
+     330ms 16.58% 58.29%     1380ms 69.35%  github.com/google/btree/internal/reference.items[go.shape.uint64].find
+     220ms 11.06% 69.35%      540ms 27.14%  github.com/google/btree/internal/reference.items[go.shape.uint64].find.func1 (inline)
+      90ms  4.52% 73.87%     1050ms 52.76%  github.com/google/btree/internal/reference.(*node[go.shape.uint64]).get
+      80ms  4.02% 77.89%       80ms  4.02%  runtime.madvise
+      70ms  3.52% 81.41%     1770ms 88.94%  github.com/google/btree.run
+      50ms  2.51% 83.92%      130ms  6.53%  github.com/google/btree/internal/reference.(*items[go.shape.uint64]).insertAt (inline)

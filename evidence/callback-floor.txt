@@ -1,0 +1,16 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/google/btree
+cpu: Apple M3
+BenchmarkCallbackFloor/google         	       3	  21039125 ns/op
+BenchmarkCallbackFloor/google         	       3	  21007500 ns/op
+BenchmarkCallbackFloor/google         	       3	  20965653 ns/op
+BenchmarkCallbackFloor/google         	       3	  20896361 ns/op
+BenchmarkCallbackFloor/google         	       3	  21030847 ns/op
+BenchmarkCallbackFloor/ordpage        	       3	  21040111 ns/op
+BenchmarkCallbackFloor/ordpage        	       3	  20901597 ns/op
+BenchmarkCallbackFloor/ordpage        	       3	  20960264 ns/op
+BenchmarkCallbackFloor/ordpage        	       3	  20981847 ns/op
+BenchmarkCallbackFloor/ordpage        	       3	  20854333 ns/op
+PASS
+ok  	github.com/google/btree	0.935s
