@@ -46,7 +46,7 @@ Apple M3, macOS/arm64, Go 1.26.3, `-cpu=1`. Times are milliseconds per whole cyc
 | Sparse (multiplicative) | 64 | 48.374 [48.171, 50.849] | 4.210 [4.056, 6.729] | **11.49×** |
 | Random 64-bit | 64 | 50.007 [48.334, 50.630] | 6.915 [6.751, 7.018] | **7.23×** |
 
-Both original workloads now clear 10× on this machine. The independently generated random keys do not. Neither result implies a universal 10× improvement. For example, an exact one-item scan must invoke its callback once: with a callback that waits 20 ms, both implementations took about 21 ms, and even an index with zero overhead cannot finish in 2.1 ms. The [callback-floor measurements](evidence/callback-floor.txt) illustrate that limit; they are not part of the workload scores.
+The median exceeds 10× on this machine for both original workloads. Not every round reached 10×: the sparse workload reached it in six of seven. The independently generated random keys did not reach 10× by median. Neither result implies a universal 10× improvement. For example, an exact one-item scan must invoke its callback once: with a callback that waits 20 ms, both implementations took about 21 ms, and even an index with zero overhead cannot finish in 2.1 ms. The [callback-floor measurements](evidence/callback-floor.txt) illustrate that limit; they are not part of the workload scores.
 
 ## Benchmark protocol
 
